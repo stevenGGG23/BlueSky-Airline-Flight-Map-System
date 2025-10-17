@@ -1,49 +1,48 @@
-BlueSky Airline Flight Map System
-Overview
+# BlueSky Airline Flight Map System
 
-The BlueSky Airline Flight Map System is a C++ program that reads data from two input files (cities.dat and flights.dat) to build and display an airline route map.
-The program organizes flight information using an adjacency list data structure, displaying all available destinations from each origin city along with flight numbers and prices.
+## Overview
+The **BlueSky Airline Flight Map System** is a C++ project that reads data from two files — `cities.dat` and `flights.dat` — to build and display an airline route map.  
+It uses an **adjacency list** structure to represent all flight connections, showing each origin city and its available destinations with flight numbers and prices.
 
-Features
+---
 
-Reads city and flight information from data files
+## Features
+- Reads and stores city and flight data from input files  
+- Constructs a flight map using adjacency lists  
+- Displays all flights grouped by origin city  
+- Alphabetically sorts destination cities  
+- Uses operator overloading and object-oriented design  
+- Includes a Makefile for automated compilation and cleanup  
 
-Builds an adjacency list to represent flight connections
+---
 
-Displays flights grouped by origin city, with destinations sorted alphabetically
-
-Uses operator overloading, object-oriented design, and file I/O
-
-Includes a Makefile for simple compilation and cleanup
-
-Project Structure
-├── main.cpp          # Program entry point; handles file input and display
-├── flightMap.cpp     # Implements FlightMapClass methods
-├── flightMap.h       # Declares FlightMapClass and data structures
-├── type.cpp          # Implements flightRec struct and overloaded operators
+## Project Structure
+```bash
+├── main.cpp          # Main program file (handles file I/O and display)
+├── flightMap.cpp     # Implementation of FlightMapClass
+├── flightMap.h       # Declaration of FlightMapClass
+├── type.cpp          # Implements flightRec struct and operators
 ├── type.h            # Declares flightRec struct
-├── Makefile          # Compiles all components and builds executable
+├── Makefile          # Automates build process
 ├── cities.dat        # Input file containing city names
 ├── flights.dat       # Input file containing flight records
 
-Compilation Instructions
+⚙️ Compilation Instructions
 
-Open a terminal in the project directory.
-
-Compile the program using:
+To compile and build the project, open a terminal in the project directory and run:
 
 make Run
 
 
-This creates the executable file named Run.
+This will compile all .cpp files and generate the executable Run.
 
-To remove compiled object files:
+To clean up object files:
 
 make clean
 
-Execution
+▶️ Execution
 
-Run the compiled program with:
+After successful compilation, execute the program using:
 
 ./Run
 
@@ -54,11 +53,11 @@ Load all cities from cities.dat
 
 Load all flights from flights.dat
 
-Display the formatted flight map
+Display the complete flight map in formatted output
 
-If either file is empty, the program will print only the header with no flight data.
+If either file is empty, only the header will be displayed.
 
-Example Output
+🧾 Example Output
 Origin                Destination           Flight      Price
 ======================================================================
 From Atlanta to:      Chicago               2901        $175
@@ -75,7 +74,7 @@ From Dallas to:       Chicago               1114        $320
                       Miami                 103         $350
                       San-Francisco         829         $250
 
-Input File Format
+🗃 Input File Format
 cities.dat
 
 Each line contains one city name:
@@ -88,7 +87,7 @@ Denver
 
 flights.dat
 
-Each line contains flight information in the format:
+Each line contains a flight record in the format:
 
 <FlightNumber> <Origin> <Destination> <Price>
 
@@ -99,13 +98,15 @@ Example:
 1172 Atlanta Memphis 47
 920 Atlanta Orlando 270
 
-Dependencies
+🧩 Dependencies
 
-Standard C++17 or later compiler (e.g., g++)
+C++17 (or later)
+
+g++ or another compliant compiler
 
 No external libraries required
 
-Author
+👨‍💻 Author
 
 Steven Gobran
 Middle Tennessee State University
