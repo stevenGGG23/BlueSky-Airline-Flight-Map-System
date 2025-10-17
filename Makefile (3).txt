@@ -1,0 +1,20 @@
+# Makefile for BlueSky Airline Flight Map Project
+
+CC=g++
+CFLAGS=-g -v
+
+## Create the executable Run
+Run:main.o type.o flightMap.o
+	$(CC) main.o type.o flightMap.o -o Run
+
+main.o:main.cpp
+	$(CC) $(CFLAGS) -c main.cpp
+
+type.o:type.cpp
+	$(CC) $(CFLAGS) -c type.cpp
+
+flightMap.o:flightMap.cpp
+	$(CC) $(CFLAGS) -c flightMap.cpp
+
+clean:
+	rm *.o
